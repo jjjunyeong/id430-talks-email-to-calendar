@@ -1,0 +1,46 @@
+# Secrets & local config (never commit)
+credentials.json
+# Google Cloud Console often downloads OAuth clients as client_secret_*.json
+client_secret*.json
+token.json
+token_calendar.json
+token_pipeline.json
+.env
+.env.*
+!.env.example
+
+# Optional: keep personal topic list local (copy from research_keywords.example.json)
+research_keywords.json
+
+# Local runtime / tooling (delete_calendar_events.py, optional cache)
+.calendar_prefetch_cache.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Node / frontend
+web/node_modules/
+web/dist/
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Misc
+*.log
